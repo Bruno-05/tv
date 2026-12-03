@@ -1,12 +1,4 @@
 #EXTM3U
-# Televisão Em Direto — canais com emissão gratuita nos sites oficiais (RTP Play, sic.pt, TVI Player,
-# Porto Canal, canal.parlamento.pt, euronews.com). TVI e CNN Portugal: link do TVI Player (a app obtém o vídeo);
-# restantes endereços tirados da iptv-org (ver iptv-org-portugal.m3u).
-# tvg-chno = número do canal no comando, como nas operadoras (1 RTP 1, 2 RTP 2, 3 SIC, 4 TVI, 6 RTP Notícias,
-# 7 CNN Portugal; o 5 é a SIC Notícias, que não está na lista). Do 8 em diante segue a ordem da lista.
-# Rádios (radio="true"): depois do último canal, de 15 em diante; a app mostra um rádio animado.
-# Endereços oficiais das rádios (Rayo/Bauer, StreamTheWorld, TSF, CMR, radio.com.pt); logótipos do radios-online.pt.
-# radio-freq = frequência FM (Lisboa; Rádio Gilão: Faro), onde fica o ponteiro do rádio. Sem ela (só online) o ponteiro anda devagar.
 #EXTINF:-1 tvg-chno="1" tvg-id="RTP1.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="Portugal",RTP 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
