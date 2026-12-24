@@ -32,25 +32,29 @@ https://stream-icy.rayo.pt/cidade.aac?direct=true
 https://stream-icy.rayo.pt/comercial.aac?direct=true
 #EXTINF:-1 tvg-chno="17" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/230/radio-comercial-portugal.1b235382.png" radio="true" group-title="Portugal",Rádio Comercial Portugal
 https://stream-icy.rayo.pt/rctuga.aac?direct=true
-#EXTINF:-1 tvg-chno="18" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/094/radio-m80.8312488f.png" radio="true" radio-freq="104.3" group-title="Portugal",M80
+#EXTINF:-1 tvg-chno="18" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/c_scale,w_300/v1764240994/brand_manager/stations/tgqbsuowzmtdhzns3ion.png" radio="true" radio-temporada="11-01/01-06" group-title="Portugal",Comercial Natal
+https://live-bauerpt.sharp-stream.com/rcxmas.aac?direct=true
+#EXTINF:-1 tvg-chno="19" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/094/radio-m80.8312488f.png" radio="true" radio-freq="104.3" group-title="Portugal",M80
 https://stream-icy.rayo.pt/m80.aac?direct=true
-#EXTINF:-1 tvg-chno="19" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/649/m80-portugal.114d22eb.png" radio="true" group-title="Portugal",M80 Portugal
+#EXTINF:-1 tvg-chno="20" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/649/m80-portugal.114d22eb.png" radio="true" group-title="Portugal",M80 Portugal
 https://stream-icy.rayo.pt/m80nacional.aac?direct=true
-#EXTINF:-1 tvg-chno="20" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/405/radio-gilao.bf103f33.png" radio="true" radio-freq="94.8" group-title="Portugal",Rádio Gilão
+#EXTINF:-1 tvg-chno="21" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/c_scale,w_300/v1764083582/brand_manager/stations/v3gmpbe0adncmk4tbqcl.png" radio="true" radio-temporada="11-01/01-06" group-title="Portugal",M80 Natal
+https://live-bauerpt.sharp-stream.com/m80natal.aac?direct=true
+#EXTINF:-1 tvg-chno="22" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/405/radio-gilao.bf103f33.png" radio="true" radio-freq="94.8" group-title="Portugal",Rádio Gilão
 https://centova.radio.com.pt/proxy/440?mp=/stream
-#EXTINF:-1 tvg-chno="21" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/909/rfm.a185c1c9.png" radio="true" radio-freq="93.2" group-title="Portugal",RFM
+#EXTINF:-1 tvg-chno="23" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/909/rfm.a185c1c9.png" radio="true" radio-freq="93.2" group-title="Portugal",RFM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC.aac
-#EXTINF:-1 tvg-chno="22" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/298/radio-tsf.254f61bb.png" radio="true" radio-freq="89.5" group-title="Portugal",TSF
+#EXTINF:-1 tvg-chno="24" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/298/radio-tsf.254f61bb.png" radio="true" radio-freq="89.5" group-title="Portugal",TSF
 https://tsfdirecto.tsf.pt/tsfdirecto.mp3
-#EXTINF:-1 tvg-chno="23" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/918/radio-observador.15ea9f2c.jpg" radio="true" radio-freq="98.7" group-title="Portugal",Rádio Observador
+#EXTINF:-1 tvg-chno="25" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/918/radio-observador.15ea9f2c.jpg" radio="true" radio-freq="98.7" group-title="Portugal",Rádio Observador
 https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac
-#EXTINF:-1 tvg-chno="24" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/955/radio-renascenca-online.4fe5fb37.png" radio="true" radio-freq="103.4" group-title="Portugal",Rádio Renascença
+#EXTINF:-1 tvg-chno="26" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/955/radio-renascenca-online.4fe5fb37.png" radio="true" radio-freq="103.4" group-title="Portugal",Rádio Renascença
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC.aac
-#EXTINF:-1 tvg-chno="25" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/358/correio-da-manha-radio.1fc8a812.png" radio="true" radio-freq="90.4" group-title="Portugal",Correio da Manhã Rádio
+#EXTINF:-1 tvg-chno="27" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/358/correio-da-manha-radio.1fc8a812.png" radio="true" radio-freq="90.4" group-title="Portugal",Correio da Manhã Rádio
 https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
-#EXTINF:-1 tvg-chno="26" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/117/mega-hits.8e4a92cb.png" radio="true" radio-freq="92.4" group-title="Portugal",Mega Hits
+#EXTINF:-1 tvg-chno="28" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/117/mega-hits.8e4a92cb.png" radio="true" radio-freq="92.4" group-title="Portugal",Mega Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac
-#EXTINF:-1 tvg-chno="27" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/435/radio-nova-era.d6d13018.png" radio="true" radio-freq="100.1" group-title="Portugal",Rádio Nova Era
+#EXTINF:-1 tvg-chno="29" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/435/radio-nova-era.d6d13018.png" radio="true" radio-freq="100.1" group-title="Portugal",Rádio Nova Era
 https://centova.radio.com.pt/proxy/478?mp=/stream
-#EXTINF:-1 tvg-chno="28" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/UW3bUzsrz6.png" radio="true" radio-freq="92.0" group-title="Portugal",Rádio Amália
+#EXTINF:-1 tvg-chno="30" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/UW3bUzsrz6.png" radio="true" radio-freq="92.0" group-title="Portugal",Rádio Amália
 https://centova.radio.com.pt/proxy/496?mp=/stream
